@@ -1,20 +1,20 @@
 {
-  "name": "uhi",
-  "package": "uhi",
-  "version": "1.0.0",
-  "title": "مكتبة uhi — مكتبة uhi للغة APL للغة APL",
-  "description": "مكتبة uhi للغة APL. كلمات عربية للغة APL تلف حزمة uhi.",
-  "entry": "uhi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uhi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uhi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uhi"
+ "name": "uhi",
+ "package": "uhi",
+ "version": "1.0.0",
+ "title": "مكتبة uhi للغة APL",
+ "description": "مكتبة uhi للغة APL. كلمات عربية للغة APL تلف حزمة uhi.",
+ "entry": "uhi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uhi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uhi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uhi"
 }
